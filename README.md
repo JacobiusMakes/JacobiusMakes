@@ -8,14 +8,14 @@
 
 I built [ParlayAPI](https://parlay-api.com) for developers working with sportsbook odds, player props and prediction markets. Open the [NBA moneyline demo](https://parlay-api.com/v1/try/basketball_nba/odds) to see a JSON response without an API key. The free tier includes 1,000 credits per month. See the [API docs](https://parlay-api.com/docs) for a first request, [pricing](https://parlay-api.com/pricing) for the limits on each plan, or the [MCP guide](https://parlay-api.com/mcp) to connect an agent.
 
-If you're choosing a data provider, [compare two feeds on one fixture](https://github.com/JacobiusMakes/awesome-sports-betting-data/blob/main/compare-odds-feeds.md). The example shows how two prices of 1.91 can refer to different markets. If you already have a sample, use the [evaluation lab](https://parlay-api.com/tools/evaluation-lab) to check a record against your required fields and plan a polling window. The lab works without an account or API key.
+If you're choosing a data provider, [compare two feeds on one fixture](https://github.com/JacobiusMakes/awesome-sports-betting-data/blob/main/compare-odds-feeds.md). The example shows how two prices of 1.91 can refer to different markets. For a Python migration, [watch two saved NBA moneylines compared locally](https://www.youtube.com/watch?v=INrAItf3wjE) or [run the example](https://github.com/JacobiusMakes/parlay-api-python/tree/main/examples/odds-migration). If you already have a sample, use the [evaluation lab](https://parlay-api.com/tools/evaluation-lab) to check a record against your required fields and plan a polling window. The lab works without an account or API key.
 
 **For agent builders**
 
 | Repo | What it gives you |
 |------|-------------------|
 | [parlayapi-betting-agent-starter](https://github.com/JacobiusMakes/parlayapi-betting-agent-starter) | The "how do I start" repo: live odds to no-vig fair lines, one marked hole for your model. One click in Colab or Codespaces, keyless |
-| [parlay-api-mcp](https://github.com/JacobiusMakes/parlay-api-mcp) | MCP server: live odds, props, and arbitrage as 22 tools in Claude, Cursor, or any MCP client. Hosted endpoint, no install: `POST https://parlay-api.com/mcp/http` |
+| [parlay-api-mcp](https://github.com/JacobiusMakes/parlay-api-mcp) | [Connect a hosted or local MCP client](https://parlay-api.com/mcp#first-call) and run the public board check. Account tools use your own key. |
 | [parlayapi-agent-tools](https://github.com/JacobiusMakes/parlayapi-agent-tools) | Ready made odds tools for LangChain, LlamaIndex, and raw OpenAI/Anthropic function calling |
 
 **For data people**
@@ -25,16 +25,16 @@ If you're choosing a data provider, [compare two feeds on one fixture](https://g
 | [Historical match odds notebook](https://github.com/JacobiusMakes/parlayapi-notebooks/tree/main/labs/historical-match) | Match a Premier League fixture to its closing prices in a Football-Data.co.uk season CSV. Includes an offline exercise and answer key. |
 | [parlayapi-notebooks](https://github.com/JacobiusMakes/parlayapi-notebooks) | Jupyter notebooks: no-vig pricing, EV, line movement, closing line value. One click Open in Colab |
 | [betting-model-starter](https://github.com/JacobiusMakes/betting-model-starter) | Template for a betting model: fetch odds and props, devig, scan edges, backtest closing line value |
-| [parlayapiR](https://github.com/JacobiusMakes/parlayapiR) | R client with devigging and Kelly sizing, keyless sandbox mode |
+| [parlayapiR](https://github.com/JacobiusMakes/parlayapiR) | [Install the R package](https://jacobiusmakes.github.io/parlayapiR/) and use its sample prices to calculate a [two-way market overround](https://jacobiusmakes.github.io/parlayapiR/reference/pa_hold.html). |
 | [awesome-sports-betting-data](https://github.com/JacobiusMakes/awesome-sports-betting-data) | Curated map of the whole space: odds APIs, historical datasets, tools, communities |
 
 **For integrators**
 
 | Repo | What it gives you |
 |------|-------------------|
-| [parlay-api-python](https://github.com/JacobiusMakes/parlay-api-python) | Python SDK: `pip install parlay-api` |
-| [parlay-api-js](https://github.com/JacobiusMakes/parlay-api-js) | JavaScript/TypeScript SDK, zero dependencies |
-| [parlayapi-collections](https://github.com/JacobiusMakes/parlayapi-collections) | Ready-to-import collections for Bruno, Postman, Insomnia, and HTTPie |
+| [parlay-api-python](https://github.com/JacobiusMakes/parlay-api-python) | [Install the 0.3.5 wheel](https://github.com/JacobiusMakes/parlay-api-python/releases/tag/v0.3.5) and turn one public NBA response into a CSV. The [FastAPI example](https://github.com/JacobiusMakes/parlay-api-python/tree/main/examples/fastapi-coverage) serves a private coverage snapshot. |
+| [parlay-api-js](https://github.com/JacobiusMakes/parlay-api-js) | [Get the JavaScript SDK](https://github.com/JacobiusMakes/parlay-api-js/releases/tag/v0.4.4) or run a [Next.js scorecard](https://github.com/JacobiusMakes/parlay-api-js/tree/main/examples/next-scorecard) with a fictional result before configuring a server-side key. |
+| [parlayapi-collections](https://github.com/JacobiusMakes/parlayapi-collections) | Import the [two-request OpenAPI example](https://github.com/JacobiusMakes/parlayapi-collections/tree/main/openapi) or open the [Postman guide](https://parlay-api.com/postman). |
 | [parlayapi-odds-action](https://github.com/JacobiusMakes/parlayapi-odds-action) | GitHub Action that pulls odds into JSON or CSV on a cron |
 | [parlayapi-sheets](https://github.com/JacobiusMakes/parlayapi-sheets) | Live odds and line shopping in Google Sheets. Try the [offline quote freshness workbook](https://github.com/JacobiusMakes/parlayapi-sheets/tree/main/workbooks/quote-freshness) with six practice quotes. |
 | [parlayapi-discord-bot](https://github.com/JacobiusMakes/parlayapi-discord-bot) | Self-hostable Discord bot: lines, moves, and a parlay checker |
@@ -43,6 +43,8 @@ If you're choosing a data provider, [compare two feeds on one fixture](https://g
 | [parlayapi-line-shopper](https://github.com/JacobiusMakes/parlayapi-line-shopper) | Shop the line from your terminal: every book's price per outcome |
 | [parlayapi-arb-scanner](https://github.com/JacobiusMakes/parlayapi-arb-scanner) | CLI arbitrage scanner, zero setup against keyless sandbox endpoints |
 | [parlay-api-arb-starter](https://github.com/JacobiusMakes/parlay-api-arb-starter) | Cross-book arbitrage in under 150 lines of Python |
+
+For the API contract, open the [current OpenAPI schema](https://parlay-api.com/openapi.json). For a Python client bug, [open an SDK issue](https://github.com/JacobiusMakes/parlay-api-python/issues) with the package version, request parameters and a redacted example. Keep keys and private account data out of public issues.
 
 Skeptics welcome: [odds-api-benchmarks](https://github.com/JacobiusMakes/odds-api-benchmarks) lets you rerun every published comparison number from your own machine, and [parlayapi-data-bounty](https://github.com/JacobiusMakes/parlayapi-data-bounty) pays free credits when you catch us serving a wrong line.
 
