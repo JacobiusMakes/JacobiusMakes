@@ -23,7 +23,7 @@ If you're choosing a data provider, [compare two feeds on one fixture](https://g
 | Repo | What it gives you |
 |------|-------------------|
 | [Historical match odds notebook](https://github.com/JacobiusMakes/parlayapi-notebooks/tree/main/labs/historical-match) | Match a Premier League fixture to its closing prices in a Football-Data.co.uk season CSV. Includes an offline exercise and answer key. |
-| [parlayapi-notebooks](https://github.com/JacobiusMakes/parlayapi-notebooks) | Jupyter notebooks: no-vig pricing, EV, line movement, closing line value. One click Open in Colab |
+| [parlayapi-notebooks](https://github.com/JacobiusMakes/parlayapi-notebooks) | Read NBA odds with pandas. Open the [English walkthrough](https://jacobiusmakes.github.io/parlayapi-notebooks/first-request/) or [cuaderno en español](https://jacobiusmakes.github.io/parlayapi-notebooks/es/cuotas-nba-python/). Both start with fictional data and offer a public sample. |
 | [betting-model-starter](https://github.com/JacobiusMakes/betting-model-starter) | Template for a betting model: fetch odds and props, devig, scan edges, backtest closing line value |
 | [parlayapiR](https://github.com/JacobiusMakes/parlayapiR) | [Install the R package](https://jacobiusmakes.github.io/parlayapiR/) and use its sample prices to calculate a [two-way market overround](https://jacobiusmakes.github.io/parlayapiR/reference/pa_hold.html). |
 | [awesome-sports-betting-data](https://github.com/JacobiusMakes/awesome-sports-betting-data) | Curated map of the whole space: odds APIs, historical datasets, tools, communities |
@@ -40,13 +40,13 @@ If you're choosing a data provider, [compare two feeds on one fixture](https://g
 | [parlayapi-discord-bot](https://github.com/JacobiusMakes/parlayapi-discord-bot) | Self-hostable Discord bot: lines, moves, and a parlay checker |
 | [parlayapi-raycast](https://github.com/JacobiusMakes/parlayapi-raycast) | Raycast extension: best available lines and betting math from your launcher |
 | [parlayapi-obs-overlay](https://github.com/JacobiusMakes/parlayapi-obs-overlay) | OBS best-line ticker for betting streamers, one HTML file, keyless |
-| [parlayapi-line-shopper](https://github.com/JacobiusMakes/parlayapi-line-shopper) | Shop the line from your terminal: every book's price per outcome |
+| [parlayapi-line-shopper](https://github.com/JacobiusMakes/parlayapi-line-shopper) | [Compare prices from your terminal](https://github.com/JacobiusMakes/parlayapi-line-shopper/releases/tag/cli-pipeline-2026-12). The CLI can rank games with comparable quotes and export the selected rows as JSON. |
 | [parlayapi-arb-scanner](https://github.com/JacobiusMakes/parlayapi-arb-scanner) | CLI arbitrage scanner, zero setup against keyless sandbox endpoints |
 | [parlay-api-arb-starter](https://github.com/JacobiusMakes/parlay-api-arb-starter) | Cross-book arbitrage in under 150 lines of Python |
 
 For the API contract, open the [current OpenAPI schema](https://parlay-api.com/openapi.json). For a Python client bug, [open an SDK issue](https://github.com/JacobiusMakes/parlay-api-python/issues) with the package version, request parameters and a redacted example. Keep keys and private account data out of public issues.
 
-Skeptics welcome: [odds-api-benchmarks](https://github.com/JacobiusMakes/odds-api-benchmarks) lets you rerun every published comparison number from your own machine, and [parlayapi-data-bounty](https://github.com/JacobiusMakes/parlayapi-data-bounty) pays free credits when you catch us serving a wrong line.
+Use the [provider comparison checklist](https://github.com/JacobiusMakes/odds-api-benchmarks) to evaluate coverage for your project. If you find a discrepancy, [report private request details to Support](https://parlay-api.com/support). The [public data-quality log](https://github.com/JacobiusMakes/parlayapi-data-bounty) explains the reporting process and the proposed credit program, which is awaiting launch.
 
 ---
 
