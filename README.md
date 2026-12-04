@@ -38,7 +38,7 @@ If you're choosing a data provider, [compare two feeds on one fixture](https://g
 | [parlayapi-odds-action](https://github.com/JacobiusMakes/parlayapi-odds-action) | GitHub Action that pulls odds into JSON or CSV on a cron |
 | [parlayapi-sheets](https://github.com/JacobiusMakes/parlayapi-sheets) | Live odds and line shopping in Google Sheets. Try the [offline quote freshness workbook](https://github.com/JacobiusMakes/parlayapi-sheets/tree/main/workbooks/quote-freshness) with six practice quotes. |
 | [parlayapi-discord-bot](https://github.com/JacobiusMakes/parlayapi-discord-bot) | Self-hostable Discord bot: lines, moves, and a parlay checker |
-| [parlayapi-raycast](https://github.com/JacobiusMakes/parlayapi-raycast) | Raycast extension: best available lines and betting math from your launcher |
+| [Sports Odds for Raycast](https://github.com/JacobiusMakes/parlayapi-raycast/releases/tag/v0.2.0) | Run the extension from source on macOS. Search a team without a key and compare the available home and away quotes. |
 | [parlayapi-obs-overlay](https://github.com/JacobiusMakes/parlayapi-obs-overlay) | OBS best-line ticker for betting streamers, one HTML file, keyless |
 | [parlayapi-line-shopper](https://github.com/JacobiusMakes/parlayapi-line-shopper) | [Compare prices from your terminal](https://github.com/JacobiusMakes/parlayapi-line-shopper/releases/tag/cli-pipeline-2026-12). The CLI can rank games with comparable quotes and export the selected rows as JSON. |
 | [parlayapi-arb-scanner](https://github.com/JacobiusMakes/parlayapi-arb-scanner) | CLI arbitrage scanner, zero setup against keyless sandbox endpoints |
