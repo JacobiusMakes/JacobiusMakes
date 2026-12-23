@@ -8,6 +8,8 @@
 
 ## ParlayAPI sports odds for developers
 
+Sports odds and player props API. Free 1,000 credits a month, no card. Starter is $5 a month for 20,000 credits ([all plans](https://parlay-api.com/pricing)).
+
 I built [ParlayAPI](https://parlay-api.com) for developers working with sportsbook odds, player props and prediction markets. [Open the NBA odds preview](https://parlay-api.com/try?utm_source=github&utm_medium=profile&utm_campaign=sports_data_preview&utm_content=founder_profile) to see which games came back and inspect a bookmaker, team and price when available. You can switch sports or build a request for the one you selected. The preview works without a key.
 
 [See the NBA JSON response](https://parlay-api.com/v1/try/basketball_nba/odds), [make a first API request](https://parlay-api.com/docs) or [connect an MCP client](https://parlay-api.com/mcp). When you need a key, check the [plan limits](https://parlay-api.com/pricing) and [create an account](https://parlay-api.com/signup?utm_source=github&utm_medium=profile&utm_campaign=sports_data_preview&utm_content=founder_profile_signup).
